@@ -52,11 +52,11 @@ npm run preview
 
 ### 1. GitHub にプッシュ
 
-1. [GitHub](https://github.com/new) で新しいリポジトリを作成（例: `cursor-test-0308`）。README や .gitignore は追加しない。
-2. 以下を実行（`YOUR_USERNAME` を自分のユーザー名に置き換え）:
+1. [GitHub](https://github.com/new) でリポジトリ `account-register-ui` を新規作成。README や .gitignore は追加しない。
+2. 以下を実行:
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/cursor-test-0308.git
+git remote add origin https://github.com/Hikaru-design/account-register-ui.git
 git push -u origin main
 ```
 
