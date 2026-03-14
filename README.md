@@ -48,11 +48,32 @@ npm run build
 npm run preview
 ```
 
+## デプロイ（GitHub + Vercel）
+
+### 1. GitHub にプッシュ
+
+1. [GitHub](https://github.com/new) で新しいリポジトリを作成（例: `cursor-test-0308`）。README や .gitignore は追加しない。
+2. 以下を実行（`YOUR_USERNAME` を自分のユーザー名に置き換え）:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/cursor-test-0308.git
+git push -u origin main
+```
+
+### 2. Vercel でデプロイ
+
+1. [Vercel](https://vercel.com) にログインし、**Add New → Project** を選択。
+2. 先ほどプッシュした GitHub リポジトリをインポート。
+3. **Build Command**: `npm run build`、**Output Directory**: `dist` は自動検出されます。**Deploy** をクリック。
+
+以降は main に push するたびに自動でデプロイされます。
+
 ## プロジェクト構成
 
 ```
 ├── index.html          # ホーム（プロトタイプ一覧）
 ├── register.html       # 新規アカウント登録
+├── vercel.json         # Vercel 用設定
 ├── src/
 │   ├── main.js        # ホーム用
 │   ├── register.js    # 登録画面用
